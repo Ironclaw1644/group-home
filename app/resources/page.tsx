@@ -72,7 +72,7 @@ export default function ResourcesPage() {
             <p className="mt-3 text-sm leading-7 text-brand-slate">
               Unity Care in Knoxville, Tennessee, offers supported living, community participation, and employment supports for people with intellectual and developmental disabilities. Tennessee&rsquo;s provider directory lists it as serving Anderson, Blount, Knox, Loudon, and Sevier counties.
             </p>
-            <a href="https://unitycaretn.com/services/supported-living" className="mt-3 inline-flex text-sm font-semibold text-brand-teal hover:text-brand-navy">Supported Living from Unity Care in Knoxville, Tennessee</a>
+            <a href="https://unitycareknoxville.com/services/supported-living" className="mt-3 inline-flex text-sm font-semibold text-brand-teal hover:text-brand-navy">Supported Living from Unity Care in Knoxville, Tennessee</a>
           </Card>
           <Card>
             <h3 className="font-semibold text-brand-navy">Substance use treatment: Lighthouse</h3>
